@@ -1,0 +1,44 @@
+[
+ {
+  "label": "Family and animation",
+  "user": 183,
+  "hits_top10": 5,
+  "genre_share": 0.4444444477558136
+ },
+ {
+  "label": "Horror",
+  "user": 4030,
+  "hits_top10": 3,
+  "genre_share": 0.875
+ },
+ {
+  "label": "Sci-fi",
+  "user": 3677,
+  "hits_top10": 5,
+  "genre_share": 0.930232584476471
+ },
+ {
+  "label": "Romance",
+  "user": 2872,
+  "hits_top10": 7,
+  "genre_share": 0.41904762387275696
+ },
+ {
+  "label": "Westerns",
+  "user": 3948,
+  "hits_top10": 1,
+  "genre_share": 0.3636363744735718
+ },
+ {
+  "label": "Crime and film noir",
+  "user": 3788,
+  "hits_top10": 5,
+  "genre_share": 0.35576921701431274
+ },
+ {
+  "label": "War films",
+  "user": 347,
+  "hits_top10": 3,
+  "genre_share": 0.4000000059604645
+ }
+]
